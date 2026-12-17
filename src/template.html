@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#142c25">
+<title>橡果卫队 · 林地塔防</title>
+<style>
+*{box-sizing:border-box;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#112621}
+body{display:grid;place-items:center;color:#fff3c7;font:700 19px 'Microsoft YaHei',sans-serif;touch-action:none}
+#back{position:fixed;inset:-5%;height:110%;width:110%;object-fit:cover;filter:blur(30px) brightness(.36);opacity:.8;pointer-events:none}
+#game{width:min(100vw,177.7777778vh);height:min(56.25vw,100vh);position:relative;display:block;box-shadow:0 0 80px 8px #08120eb0;touch-action:none}
+#loading{position:fixed;text-align:center;text-shadow:0 2px 4px #23190d;letter-spacing:.1em}
+#loading strong{display:block;font-size:35px;letter-spacing:.23em;margin:10px auto;color:#ffd76b}
+#turn{display:none}
+@media (orientation:portrait){#turn{position:fixed;display:block;bottom:13vh;color:#ffefc5;font-size:15px}}
+</style>
+</head>
+<body><img id="back" alt="">
+<canvas id="game" width="1280" height="720" aria-label="橡果卫队。点击空地建塔，空格迎战，H 移动英雄，Q W E 使用技能，P 暂停。"></canvas>
+<div id="loading"><strong>橡果卫队</strong>正在召集森林守卫…</div>
+<div id="turn">横过屏幕，获得更大的战场视野</div>
+<script>
+/* BUNDLE */
+</script>
+</body>
+</html>
